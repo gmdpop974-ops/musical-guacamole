@@ -937,6 +937,8 @@ export default function App() {
                   </h3>
                   <p className="text-xs text-slate-400">
                     Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
+                  <p className="text-xs text-slate-400">
+                    Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
                   </p>
                   <a
                     href={PREMIUM_PAYMENT_LINK}
@@ -968,6 +970,12 @@ export default function App() {
                     </button>
                   </div>
                   {activationError && (
+                    <p className="text-xs text-rose-400">Code invalide. Vérifiez votre reçu Ko-fi.</p>
+                  )}
+                  {activationSuccess && (
+                    <p className="text-xs text-emerald-400">Accès VIP PRO activé avec succès !</p>
+                  )}
+                </form>
                     <p className="text-xs text-rose-400">Code invalide. Vérifiez votre reçu Ko-fi.</p>
                   )}
                   {activationSuccess && (
