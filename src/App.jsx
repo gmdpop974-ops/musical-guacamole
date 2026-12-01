@@ -940,9 +940,7 @@ export default function App() {
                   <p className="text-xs text-slate-400">
                     Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
                   </p>
-                  <<p className="text-xs text-slate-400">
-  Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
-</p>
+                 
 <a
   href={PREMIUM_PAYMENT_LINK}
   target="_blank"
