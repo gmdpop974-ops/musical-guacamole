@@ -915,7 +915,7 @@ export default function App() {
         )}
 
         {/* ================= ONGLET VIP PRO ================= */}
-        {activeTab === 'vip' && (
+       {activeTab === 'vip' && (
           <div className={`max-w-xl mx-auto bg-slate-900 border ${themeStyles.cardBorder} rounded-2xl p-6 md:p-8 shadow-2xl`}>
             <div className="text-center">
               <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center mx-auto shadow-lg shadow-amber-500/20 mb-4">
@@ -923,8 +923,8 @@ export default function App() {
               </div>
               <h2 className="text-2xl font-bold text-white">Espace VIP PRO LifeSync</h2>
               <p className="text-slate-400 text-sm mt-2">
-                {isVip 
-                  ? "Votre accès VIP PRO est actif : Thèmes exclusifs, Coach IA Stratégique, Défis illimités et Sons Focus débloqués." 
+                {isVip
+                  ? "Votre accès VIP PRO est actif : Thèmes exclusifs, Coach IA Stratégique, Défis illimités et Sons Focus débloqués."
                   : "Passez au niveau supérieur avec les thèmes exclusifs, l'audio d'ambiance Focus et le Coach IA."}
               </p>
             </div>
@@ -932,11 +932,17 @@ export default function App() {
             {isVip ? (
               <div className="mt-8 bg-amber-950/30 border border-amber-500/30 rounded-xl p-6 text-center space-y-3">
                 <CheckCircle className="w-10 h-10 text-amber-400 mx-auto" />
-               <h3 className="font-semibold text-sm text-white flex items-center gap-2">
+                <p className="text-sm font-semibold text-white">Votre statut VIP PRO est activé</p>
+                <p className="text-xs text-slate-400">
+                  Profitez de toutes les fonctionnalités débloquées sur votre espace LifeSync.
+                </p>
+              </div>
+            ) : (
+              <div className="mt-8 space-y-6">
+                <div className="bg-slate-950/60 border border-slate-800 p-5 rounded-xl space-y-3">
+                  <h3 className="font-semibold text-sm text-white flex items-center gap-2">
                     <Zap className="w-4 h-4 text-amber-400" /> Étape 1 : Obtenir le sésame (4,99 € à vie)
                   </h3>
-                  <p className="text-xs text-slate-400">
-                    Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
                   <p className="text-xs text-slate-400">
                     Soutenez le développement de LifeSync sur Ko-fi et recevez immédiatement votre code d'activation VIP à vie.
                   </p>
