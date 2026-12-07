@@ -213,8 +213,8 @@ export default function App() {
     (Math.min(waterGlasses, 8) / 8) * 25 +
     (Math.min(sleepHours, 8) / 8) * 25 +
     (habits.length > 0 ? (habitsDoneCount / habits.length) * 25 : 0) +
-    20 +
     (challengeDone ? 5 : 0);
+    basescore
   const globalScore = Math.min(100, Math.round(baseScore));
 
   // Clôturer la journée
