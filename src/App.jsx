@@ -209,7 +209,7 @@ export default function App() {
   const habitsDoneCount = habits.filter(h => h.done).length;
   const totalCalories = meals.reduce((acc, m) => acc + m.calories, 0);
   const currentBalance = transactions.reduce((acc, t) => t.type === 'income' ? acc + t.amount : acc - t.amount, 0);
-  const baseScore =
+ const baseScore =
     (Math.min(waterGlasses, 8) / 8) * 25 +
     (Math.min(sleepHours, 8) / 8) * 25 +
     (habits.length > 0 ? (habitsDoneCount / habits.length) * 25 : 0) +
