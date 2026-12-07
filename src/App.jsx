@@ -33,7 +33,7 @@ export default function App() {
 
   // --- ÉTATS DES FONCTIONNALITÉS ---
   const [waterGlasses, setWaterGlasses] = useState(() => Number(localStorage.getItem('ls_water')) || 0);
-  const [sleepHours, setSleepHours] = useState(() => Number(localStorage.getItem('ls_sleep')) || 7.5);
+  const [sleepHours, setSleepHours] = useState(() => Number(localStorage.getItem('ls_sleep')) || 0);
   const [mood, setMood] = useState(() => localStorage.getItem('ls_mood') || 'Énergique ⚡');
 
   const [meals, setMeals] = useState(() => JSON.parse(localStorage.getItem('ls_meals')) || [
