@@ -440,7 +440,7 @@ export default function App() {
           </div>
           <div className="flex flex-wrap items-center gap-2.5">
             <button
-              onClick={handleExportData}
+              onClick={handleSaveProgress}
               className="flex items-center gap-1.5 bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-slate-200 px-3 py-2 rounded-xl text-xs font-semibold transition-all"
               title="Télécharger une sauvegarde complète de vos données"
             >
