@@ -186,9 +186,26 @@ export default function App() {
   useEffect(() => { localStorage.setItem('ls_challenge_idx', challengeIdx); }, [challengeIdx]);
   useEffect(() => { localStorage.setItem('ls_challenge_done', challengeDone); }, [challengeDone]);
 
-  const notifyStatus = (msg) => {
-    setStatusMessage(msg);
-    setTimeout(() => setStatusMessage(''), 4000);
+  const handleSaveProgress = () => {
+    try {
+      localStorage.setItem('ls_theme', vipTheme);
+      localStorage.setItem('ls_water', String(waterGlasses));
+      localStorage.setItem('ls_sleep', String(sleepHours));
+      localStorage.setItem('ls_mood', mood);
+      localStorage.setItem('ls_meals', JSON.stringify(meals));
+      localStorage.setItem('ls_habits', JSON.stringify(habits));
+      localStorage.setItem('ls_money', JSON.stringify(transactions));
+      localStorage.setItem('ls_social', JSON.stringify(notes));
+      localStorage.setItem('ls_history', JSON.stringify(dailyHistory));
+      localStorage.setItem('ls_challenge_idx', String(challengeIdx));
+      localStorage.setItem('ls_challenge_done', String(challengeDone));
+
+      setStatusMessage('Progression sauvegardée dans LifeSync ✓');
+      setTimeout(() => setStatusMessage(''), 4000);
+    } catch (err) {
+      setStatusMessage('Erreur lors de la sauvegarde locale.');
+      setTimeout(() => setStatusMessage(''), 4000);
+    }
   };
 
   // Activation VIP
