@@ -536,7 +536,7 @@ export default function App() {
               <span className="text-xs text-slate-400">{dailyHistory.length} enregistré(s)</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-              {dailyHistory.map(item => (
+              {dailyHistory.slice(0, isVip ? 30 : 3).map(item => (
                 <div key={item.id} className="bg-slate-950/70 border border-slate-800/80 p-3.5 rounded-xl text-xs space-y-1">
                   <div className="flex items-center justify-between font-bold text-slate-200">
                     <span>{item.date}</span>
