@@ -526,7 +526,45 @@ export default function App() {
           </div>
         </div>
 
-{/* --- HISTORIQUE DES BILANS QUOTIDIENS --- */}
+{/* --- EFFORTS DU JOUR --- */}
+        <div className={`bg-slate-900/80 border ${themeStyles.cardBorder} rounded-2xl p-5 shadow-lg space-y-3`}>
+          <div className="flex items-center justify-between">
+            <h4 className="text-sm font-bold text-white">
+              Efforts du jour
+            </h4>
+            <span className="text-xs font-bold text-amber-400">
+              {globalScore} / 100
+            </span>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+            <div className="bg-slate-950/70 border border-slate-800/80 p-3 rounded-xl">
+              <div className="text-slate-400">Eau</div>
+              <div className="mt-1 font-bold text-slate-100">{Math.min(waterGlasses, 8)} / 8 verres</div>
+              <div className="text-[11px] text-sky-400">+{Math.round((Math.min(waterGlasses, 8) / 8) * 25)} pts</div>
+            </div>
+
+            <div className="bg-slate-950/70 border border-slate-800/80 p-3 rounded-xl">
+              <div className="text-slate-400">Sommeil</div>
+              <div className="mt-1 font-bold text-slate-100">{sleepHours} / 8 h</div>
+              <div className="text-[11px] text-sky-400">+{Math.round((Math.min(sleepHours, 8) / 8) * 25)} pts</div>
+            </div>
+
+            <div className="bg-slate-950/70 border border-slate-800/80 p-3 rounded-xl">
+              <div className="text-slate-400">Habitudes</div>
+              <div className="mt-1 font-bold text-slate-100">{habitsDoneCount} / {habits.length}</div>
+              <div className="text-[11px] text-sky-400">+{habits.length > 0 ? Math.round((habitsDoneCount / habits.length) * 25) : 0} pts</div>
+            </div>
+
+            <div className="bg-slate-950/70 border border-slate-800/80 p-3 rounded-xl">
+              <div className="text-slate-400">Défi</div>
+              <div className="mt-1 font-bold text-slate-100">{challengeDone ? 'Validé' : 'À faire'}</div>
+              <div className="text-[11px] text-sky-400">+{challengeDone ? 5 : 0} pts</div>
+            </div>
+          </div>
+        </div>
+
+        {/* --- HISTORIQUE DES BILANS QUOTIDIENS --- */}
         {dailyHistory.length > 0 && (
           <div className={`bg-slate-900/80 border ${themeStyles.cardBorder} rounded-2xl p-5 shadow-lg space-y-3`}>
             <div className="flex items-center justify-between">
