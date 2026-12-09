@@ -526,12 +526,12 @@ export default function App() {
           </div>
         </div>
 
-        {/* --- HISTORIQUE DES BILANS QUOTIDIENS --- */}
+{/* --- HISTORIQUE DES BILANS QUOTIDIENS --- */}
         {dailyHistory.length > 0 && (
           <div className={`bg-slate-900/80 border ${themeStyles.cardBorder} rounded-2xl p-5 shadow-lg space-y-3`}>
             <div className="flex items-center justify-between">
               <h4 className="text-sm font-bold text-white flex items-center gap-2">
-                <CalendarCheck className="w-4 h-4 text-emerald-400" /> Historique des bilans {isVip ? '(jusqu\'à 30 bilans VIP)' : '(3 derniers bilans)'}
+                <CalendarCheck className="w-4 h-4 text-emerald-400" /> Historique des bilans {isVip ? "(jusqu'à 30 bilans VIP)" : '(3 derniers bilans)'}
               </h4>
               <span className="text-xs text-slate-400">{dailyHistory.length} enregistré(s)</span>
             </div>
