@@ -69,6 +69,36 @@ export default function App() {
     { id: 1, text: 'Appeler un proche cette semaine 📞' }
   ]);
   const [noteInput, setNoteInput] = useState('');
+  const [showResetMenu, setShowResetMenu] = useState(false);
+  const [confirmResetAll, setConfirmResetAll] = useState(false);
+
+  const handleResetDay = () => {
+    setWaterGlasses(0);
+    setSleepHours(0);
+    setMood('Énergique ⚡');
+    setChallengeDone(false);
+    setHabits(prev => prev.map(h => ({ ...h, done: false })));
+    setShowResetMenu(false);
+    setConfirmResetAll(false);
+  };
+
+  const handleResetAll = () => {
+    if (!confirmResetAll) {
+      setConfirmResetAll(true);
+      return;
+    }
+    setWaterGlasses(0);
+    setSleepHours(0);
+    setMood('Énergique ⚡');
+    setChallengeDone(false);
+    setHabits(prev => prev.map(h => ({ ...h, done: false })));
+    setMeals([]);
+    setTransactions([]);
+    setNotes([]);
+    setDailyHistory([]);
+    setShowResetMenu(false);
+    setConfirmResetAll(false);
+  };
 
   // --- HISTORIQUE DE BILANS & RESTAURATION JSON ---
   const [dailyHistory, setDailyHistory] = useState(() => JSON.parse(localStorage.getItem('ls_history')) || []);
